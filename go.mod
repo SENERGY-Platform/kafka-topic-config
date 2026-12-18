@@ -8,13 +8,13 @@ require (
 	github.com/SENERGY-Platform/go-service-base/struct-logger v0.8.2
 	github.com/SENERGY-Platform/models/go v0.0.0-20261124133222-4fa8ec1f8523
 	github.com/goccy/go-yaml v1.19.2
-	github.com/moby/moby/api v1.57.0
+	github.com/moby/moby/api v1.57.1
 	github.com/segmentio/kafka-go v0.4.51
 	github.com/testcontainers/testcontainers-go v0.45.0
 	github.com/testcontainers/testcontainers-go/modules/compose v0.45.0
-	k8s.io/api v0.37.3
-	k8s.io/apimachinery v0.37.3
-	k8s.io/client-go v0.37.3
+	k8s.io/api v0.37.4
+	k8s.io/apimachinery v0.37.4
+	k8s.io/client-go v0.37.4
 )
 
 require (
